@@ -1,0 +1,880 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carat Horizon Hotel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-LdN9VAmD4F1a7l1YvKfZC3D6Qh1+P1Z9S2IyvzIHz9GwJdD6lK1Lhyz2ZfrpVXQmtRgjl4l2Yg9vP2JUB1zU2Q==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="icon" href="image/logo.png" type="image/png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header fade-up">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Carat Horizon Hotel home">
+        <span class="brand-mark">
+          <img loading="lazy" src="image/logo.png" alt="Carat Horizon logo" />
+        </span>
+        <div class="brand-copy">
+          <strong class="brand-name">Carat Horizon</strong>
+          <span class="brand-tagline">Luxury Hotel</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#home"><i class="fa-solid fa-house"></i>Home</a>
+        <a href="#about"><i class="fa-solid fa-circle-info"></i>About</a>
+        <a href="#rooms"><i class="fa-solid fa-bed"></i>Rooms</a>
+        <a href="#facilities"><i class="fa-solid fa-spa"></i>Facilities</a>
+        <a href="#gallery"><i class="fa-solid fa-image"></i>Gallery</a>
+        <a href="#testimonials"><i class="fa-solid fa-star"></i>Testimonials</a>
+        <a href="#contact"><i class="fa-solid fa-envelope"></i>Contact</a>
+      </nav>
+
+      <a href="#booking" class="button button-primary">Book Now</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero fade-up delay-1" id="home">
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy fade-up delay-1">
+          <span class="eyebrow">Carat Horizon Hotel</span>
+          <h1>Experience Luxury Beyond Expectations</h1>
+          <p>Discover elegant rooms, world-class hospitality, premium facilities, and unforgettable experiences at Carat Horizon Hotel.</p>
+          <div class="hero-actions">
+            <a href="#booking" class="button button-primary">Book Now</a>
+            <a href="#rooms" class="button button-secondary">Explore Rooms</a>
+            <a href="#about" class="button button-secondary hero-virtual-tour"><i class="fa-solid fa-play"></i>Virtual Tour</a>
+          </div>
+        </div>
+        <div class="hero-media fade-up delay-2" aria-hidden="true">
+          <img loading="lazy" src="image/lobby.jpeg" alt="Carat Horizon luxury lobby" />
+        </div>
+      </div>
+      <div class="container hero-stats fade-up delay-3">
+        <div class="hero-stats-grid">
+          <div class="stat-card">
+            <strong>120+</strong>
+            <span>Luxury Rooms</span>
+          </div>
+          <div class="stat-card">
+            <strong>25+</strong>
+            <span>Years of Hospitality Experience</span>
+          </div>
+          <div class="stat-card">
+            <strong>98%</strong>
+            <span>Guest Satisfaction</span>
+          </div>
+          <div class="stat-card">
+            <strong>24/7</strong>
+            <span>Concierge Service</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="booking" class="booking-panel fade-up delay-1">
+      <div class="container booking-form fade-up">
+        <form id="booking-form" class="booking-grid" novalidate>
+          <div class="booking-card">
+            <label for="checkin"><i class="fa-regular fa-calendar"></i> Check-in</label>
+            <input id="checkin" type="date" />
+          </div>
+          <div class="booking-card">
+            <label for="checkout"><i class="fa-regular fa-calendar"></i> Check-out</label>
+            <input id="checkout" type="date" />
+          </div>
+          <div class="booking-card">
+            <label for="adults"><i class="fa-solid fa-user"></i> Adults</label>
+            <div class="quantity-control" data-field="adults" data-min="1" data-max="10">
+              <button type="button" class="quantity-button quantity-decrease" aria-label="Decrease adults">−</button>
+              <span class="quantity-value" id="adults-value">2</span>
+              <button type="button" class="quantity-button quantity-increase" aria-label="Increase adults">+</button>
+            </div>
+            <input id="adults" name="adults" type="hidden" value="2" />
+          </div>
+          <div class="booking-card">
+            <label for="children"><i class="fa-solid fa-child"></i> Children</label>
+            <div class="quantity-control" data-field="children" data-min="0" data-max="10">
+              <button type="button" class="quantity-button quantity-decrease" aria-label="Decrease children">−</button>
+              <span class="quantity-value" id="children-value">0</span>
+              <button type="button" class="quantity-button quantity-increase" aria-label="Increase children">+</button>
+            </div>
+            <input id="children" name="children" type="hidden" value="0" />
+          </div>
+          <div class="booking-card">
+            <label for="booking-rooms"><i class="fa-solid fa-bed"></i> Rooms</label>
+            <div class="quantity-control" data-field="booking-rooms" data-min="1" data-max="5">
+              <button type="button" class="quantity-button quantity-decrease" aria-label="Decrease rooms">−</button>
+              <span class="quantity-value" id="booking-rooms-value">1</span>
+              <button type="button" class="quantity-button quantity-increase" aria-label="Increase rooms">+</button>
+            </div>
+            <input id="booking-rooms" name="rooms" type="hidden" value="1" />
+          </div>
+          <div class="booking-card">
+            <label for="promo"><i class="fa-solid fa-tag"></i> Promo Code</label>
+            <input id="promo" type="text" placeholder="Enter promo code" />
+          </div>
+          <button type="submit" class="button button-accent booking-submit">Check Availability</button>
+          <p class="booking-message" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="featured-rooms fade-up delay-1" id="rooms">
+      <div class="container section-head fade-up delay-1">
+        <span class="eyebrow">Featured Rooms</span>
+        <h2>Exclusive suites crafted for comfort.</h2>
+      </div>
+      <div class="container rooms-grid">
+        <article class="room-card fade-up delay-1">
+          <img loading="lazy" src="image/delux.jpeg" alt="Deluxe Room" />
+          <div class="card-content">
+            <h3>Deluxe Room</h3>
+            <p class="room-summary">Modern guest room with elegant furnishings for couples or solo travellers.</p>
+            <ul class="room-features">
+              <li>35–45㎡</li>
+              <li>King Bed</li>
+              <li>2 Guests</li>
+              <li>Free Wi-Fi</li>
+              <li>Smart TV</li>
+              <li>Coffee Station</li>
+            </ul>
+            <div class="room-price-row">
+              <span class="room-price">From RM 450 / night</span>
+            </div>
+            <div class="room-actions">
+              <button class="button button-primary room-details-toggle" aria-expanded="false">View Details</button>
+            </div>
+            <div class="room-details" hidden>
+              <p><strong>Bathroom:</strong> Ensuite with rain shower and premium toiletries.</p>
+              <p><strong>View:</strong> City skyline with evening lights.</p>
+              <p><strong>Amenities:</strong> Nespresso machine, in-room safe, bathrobes.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="room-card fade-up delay-2">
+          <img loading="lazy" src="image/premier.jpeg" alt="Premier Suite" />
+          <div class="card-content">
+            <h3>Premier Suite</h3>
+            <p class="room-summary">Spacious suite with a separate living area, ideal for guests who want extra room to relax.</p>
+            <ul class="room-features">
+              <li>60–70㎡</li>
+              <li>King Bed</li>
+              <li>2 Guests</li>
+              <li>High-Speed Wi-Fi</li>
+              <li>65" Smart TV</li>
+              <li>Premium Mini Bar</li>
+            </ul>
+            <div class="room-price-row">
+              <span class="room-price">From RM 780 / night</span>
+            </div>
+            <div class="room-actions">
+              <button class="button button-primary room-details-toggle" aria-expanded="false">View Details</button>
+            </div>
+            <div class="room-details" hidden>
+              <p><strong>Bathroom:</strong> Walk-in shower with luxury bath amenities.</p>
+              <p><strong>View:</strong> Courtyard or partial city views.</p>
+              <p><strong>Amenities:</strong> Separate seating area, dining table, minibar.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="room-card fade-up delay-3">
+          <img loading="lazy" src="image/excutive.jpeg" alt="Executive Suite" />
+          <div class="card-content">
+            <h3>Executive Suite</h3>
+            <p class="room-summary">Business-friendly suite with a dedicated workspace and premium amenities.</p>
+            <ul class="room-features">
+              <li>90–110㎡</li>
+              <li>King Bed</li>
+              <li>4 Guests</li>
+              <li>Premium Wi-Fi</li>
+              <li>75" Smart TV</li>
+              <li>Luxury Bathtub</li>
+            </ul>
+            <div class="room-price-row">
+              <span class="room-price">From RM 1,000 / night</span>
+            </div>
+            <div class="room-actions">
+              <button class="button button-primary room-details-toggle" aria-expanded="false">View Details</button>
+            </div>
+            <div class="room-details" hidden>
+              <p><strong>Bathroom:</strong> Double vanity and separate bathtub.</p>
+              <p><strong>View:</strong> Park or river views where available.</p>
+              <p><strong>Amenities:</strong> Work desk, iron/ironing board, complimentary pressing service.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="room-card fade-up delay-4">
+          <img loading="lazy" src="image/horizon.jpeg" alt="Horizon Suite" />
+          <div class="card-content">
+            <h3>Horizon Suite</h3>
+            <p class="room-summary">Our most luxurious suite with panoramic views, exclusive amenities, and premium service.</p>
+            <ul class="room-features">
+              <li>140–180㎡</li>
+              <li>Super King Bed</li>
+              <li>4 Guests</li>
+              <li>Premium Wi-Fi</li>
+              <li>85" Smart TV</li>
+              <li>Private Bar</li>
+            </ul>
+            <div class="room-price-row">
+              <span class="room-price">From RM 1,200 / night</span>
+            </div>
+            <div class="room-actions">
+              <button class="button button-primary room-details-toggle" aria-expanded="false">View Details</button>
+            </div>
+            <div class="room-details" hidden>
+              <p><strong>Bathroom:</strong> Marble-clad bathroom with freestanding tub and designer amenities.</p>
+              <p><strong>View:</strong> Panoramic skyline and landmark views.</p>
+              <p><strong>Amenities:</strong> Private butler service on request, in-room dining setup.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="facilities fade-up delay-1" id="facilities">
+      <div class="container section-head fade-up delay-1">
+        <span class="eyebrow">Our Facilities</span>
+        <h2>Everything you need for a relaxing stay.</h2>
+      </div>
+      <div class="container facilities-grid">
+        <div class="facility-card fade-up delay-1">
+          <img loading="lazy" src="image/swimming pool.jpeg" alt="Swimming Pool" />
+          <i class="fa-solid fa-water-ladder"></i>
+          <h3>Swimming Pool</h3>
+          <p>Infinity rooftop pool with panoramic city skyline views.</p>
+        </div>
+        <div class="facility-card fade-up delay-2">
+          <img loading="lazy" src="image/gym.jpeg" alt="Fitness Centre" />
+          <i class="fa-solid fa-dumbbell"></i>
+          <h3>Fitness Centre</h3>
+          <p>Modern gym equipped with premium fitness equipment, open 24 hours.</p>
+        </div>
+        <div class="facility-card fade-up delay-3">
+          <img loading="lazy" src="image/fine dine.jpeg" alt="Fine Dining" />
+          <i class="fa-solid fa-utensils"></i>
+          <h3>Fine Dining</h3>
+          <p>International cuisine prepared by award-winning chefs.</p>
+        </div>
+        <div class="facility-card fade-up delay-1">
+          <img loading="lazy" src="image/spa.jpeg" alt="Spa & Wellness" />
+          <i class="fa-solid fa-spa"></i>
+          <h3>Spa & Wellness</h3>
+          <p>Luxury massage, sauna, and wellness treatments.</p>
+        </div>
+        <div class="facility-card fade-up delay-2">
+          <img loading="lazy" src="image/parking.jpeg" alt="Parking" />
+          <i class="fa-solid fa-car-side"></i>
+          <h3>Parking</h3>
+          <p>Secure underground parking with 24-hour CCTV surveillance and valet service.</p>
+        </div>
+        <div class="facility-card fade-up delay-3">
+          <img loading="lazy" src="image/lobby.jpeg" alt="Concierge" />
+          <i class="fa-solid fa-headset"></i>
+          <h3>Concierge</h3>
+          <p>Professional concierge assistance available 24/7.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery fade-up delay-1" id="gallery">
+      <div class="container section-head fade-up delay-1">
+        <span class="eyebrow">Gallery</span>
+        <h2>Luxury spaces captured in elegant detail.</h2>
+      </div>
+      <div class="container gallery-grid">
+        <article class="gallery-card fade-up delay-1">
+          <img loading="lazy" src="image/horizon.jpeg" alt="Luxury lounge" />
+        </article>
+        <article class="gallery-card fade-up delay-2">
+          <img loading="lazy" src="image/lobby.jpeg" alt="Hotel lobby" />
+        </article>
+        <article class="gallery-card fade-up delay-3">
+          <img loading="lazy" src="image/delux.jpeg" alt="Deluxe room" />
+        </article>
+        <article class="gallery-card fade-up delay-1">
+          <img loading="lazy" src="image/excutive.jpeg" alt="Executive suite" />
+        </article>
+        <article class="gallery-card fade-up delay-2">
+          <img loading="lazy" src="image/swimming pool.jpeg" alt="Infinity pool" />
+        </article>
+        <article class="gallery-card fade-up delay-3">
+          <img loading="lazy" src="image/spa.jpeg" alt="Spa interior" />
+        </article>
+      </div>
+    </section>
+
+    <section class="about fade-up delay-1" id="about">
+      <div class="container about-grid">
+        <div class="about-copy fade-up delay-1">
+          <span class="eyebrow">About Us</span>
+          <h2>Experience true luxury and warm hospitality.</h2>
+          <p>At Carat Horizon Hotel, we combine modern elegance with authentic Malaysian warmth to create memorable experiences for every guest.</p>
+          <ul class="about-list">
+            <li><i class="fa-solid fa-check"></i>Luxury accommodation designed for comfort</li>
+            <li><i class="fa-solid fa-check"></i>Exceptional service and personalised care</li>
+            <li><i class="fa-solid fa-check"></i>Award-winning hospitality in the city centre</li>
+          </ul>
+          <div class="about-stats">
+            <div class="stat-card">
+              <strong>120+</strong>
+              <span>Luxury Rooms</span>
+            </div>
+            <div class="stat-card">
+              <strong>25+</strong>
+              <span>Years of Hospitality Experience</span>
+            </div>
+            <div class="stat-card">
+              <strong>98%</strong>
+              <span>Guest Satisfaction</span>
+            </div>
+            <div class="stat-card">
+              <strong>24/7</strong>
+              <span>Concierge Service</span>
+            </div>
+          </div>
+          <a href="#contact" class="button button-secondary">Explore More</a>
+        </div>
+        <div class="about-visual fade-up delay-2">
+          <video
+            class="video-card"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="auto"
+            aria-label="Hotel experience video"
+          >
+            <source src="image/25mb.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+          <p class="video-caption">A short visual journey showcasing Carat Horizon’s attentive service, luxurious atmosphere, and guest experiences.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials fade-up delay-1" id="testimonials">
+      <div class="container section-head fade-up delay-1">
+        <span class="eyebrow">Testimonials</span>
+        <h2>What our guests say</h2>
+      </div>
+      <div class="container testimonials-grid">
+        <article class="testimonial-card fade-up delay-1">
+          <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+          <p>"The room was stunning and the staff were incredibly friendly. A perfect stay in Kuala Lumpur."</p>
+          <div class="testimonial-meta">
+            <div class="testimonial-avatar"><img loading="lazy" src="image/sarsah.jpg" alt="Sarah Lim" /></div>
+            <div>
+              <strong>Sarah Lim</strong>
+              <span>Kuala Lumpur</span>
+              <span class="testimonial-submeta">Verified Guest</span>
+              <span class="testimonial-submeta">Stayed March 2026</span>
+            </div>
+          </div>
+        </article>
+        <article class="testimonial-card fade-up delay-2">
+          <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+          <p>"Excellent service and great facilities. The infinity pool has a stunning view."</p>
+          <div class="testimonial-meta">
+            <div class="testimonial-avatar"><img loading="lazy" src="image/james.jpg" alt="James Tan" /></div>
+            <div>
+              <strong>James Tan</strong>
+              <span>Singapore</span>
+              <span class="testimonial-submeta">Verified Guest</span>
+              <span class="testimonial-submeta">Stayed March 2026</span>
+            </div>
+          </div>
+        </article>
+        <article class="testimonial-card fade-up delay-3">
+          <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+          <p>"The best hotel experience in KL. I will definitely come back again!"</p>
+          <div class="testimonial-meta">
+            <div class="testimonial-avatar"><img loading="lazy" src="image/aisha.jpeg" alt="Aisha Rahman" /></div>
+            <div>
+              <strong>Aisha Rahman</strong>
+              <span>Malaysia</span>
+              <span class="testimonial-submeta">Verified Guest</span>
+              <span class="testimonial-submeta">Stayed March 2026</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact fade-up delay-1" id="contact">
+      <div class="container section-head fade-up delay-1">
+        <span class="eyebrow">Contact</span>
+        <h2>Ready to plan your stay?</h2>
+      </div>
+      <div class="container contact-grid fade-up delay-2">
+        <div class="map-card">
+          <iframe title="Carat Horizon Hotel location" src="https://maps.google.com/maps?q=No.1%20Jalan%20Ampang%2C%2050450%20Kuala%20Lumpur&t=&z=15&ie=UTF8&iwloc=&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <div class="contact-card">
+          <h3>Get in Touch</h3>
+          <div class="contact-details">
+            <div class="contact-item">
+              <span class="contact-icon"><i class="fa-solid fa-location-dot"></i></span>
+              <p>No. 1, Jalan Ampang, 50450 Kuala Lumpur, Malaysia</p>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon"><i class="fa-solid fa-phone"></i></span>
+              <p>+60 3-1234 5678</p>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon"><i class="fa-solid fa-envelope"></i></span>
+              <p><a href="mailto:info@carathorizonhotel.com">info@carathorizonhotel.com</a></p>
+            </div>
+            <div class="contact-item contact-info-card">
+              <span class="contact-icon"><i class="fa-solid fa-clock"></i></span>
+              <div>
+                <strong>Front Desk</strong>
+                <p>24 Hours</p>
+              </div>
+            </div>
+            <div class="contact-item contact-info-card">
+              <span class="contact-icon"><i class="fa-solid fa-calendar-day"></i></span>
+              <div>
+                <strong>Reservations</strong>
+                <p>Daily | 8:00 AM – 10:00 PM</p>
+              </div>
+            </div>
+            <div class="contact-item contact-info-card">
+              <span class="contact-icon"><i class="fa-solid fa-door-open"></i></span>
+              <div>
+                <strong>Check-in</strong>
+                <p>3:00 PM</p>
+              </div>
+            </div>
+            <div class="contact-item contact-info-card">
+              <span class="contact-icon"><i class="fa-solid fa-door-closed"></i></span>
+              <div>
+                <strong>Check-out</strong>
+                <p>12:00 PM</p>
+              </div>
+            </div>
+            <div class="contact-item contact-info-card">
+              <span class="contact-icon"><i class="fa-solid fa-reply"></i></span>
+              <div>
+                <strong>Response Time</strong>
+                <p>We usually respond within 24 hours.</p>
+              </div>
+            </div>
+          </div>
+          <div class="message-card">
+            <h3>Send a Message</h3>
+            <form class="contact-form" novalidate>
+              <label class="sr-only" for="contact-name">Full Name</label>
+              <input id="contact-name" type="text" placeholder="Full Name" required />
+              <label class="sr-only" for="contact-email">Email Address</label>
+              <input id="contact-email" type="email" placeholder="Email Address" required />
+              <label class="sr-only" for="contact-phone">Phone Number</label>
+              <input id="contact-phone" type="tel" placeholder="Phone Number" required />
+              <label class="sr-only" for="contact-message">Message</label>
+              <textarea id="contact-message" rows="4" placeholder="Message" required></textarea>
+              <button type="submit" class="button button-primary">Send Message</button>
+              <p class="contact-success" hidden></p>
+            </form>
+          </div>
+          <div class="social-links">
+            <a href="https://www.facebook.com/CaratHorizonHotel" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/CaratHorizonHotel" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.youtube.com/CaratHorizonHotel" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="container newsletter-wrapper fade-up delay-3">
+        <div class="newsletter-card">
+          <h3>Stay Updated</h3>
+          <p>Subscribe to receive exclusive hotel offers, seasonal promotions, and the latest news from Carat Horizon Hotel.</p>
+          <form class="newsletter-form">
+            <label class="sr-only" for="newsletter-email">Email address</label>
+            <input id="newsletter-email" type="email" placeholder="Enter your email" />
+            <button type="submit" class="button button-primary">Subscribe</button>
+            <p class="newsletter-success" hidden></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer fade-up delay-1">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="image/logo.png" alt="Carat Horizon logo" class="footer-logo" loading="lazy" />
+        <strong>Carat Horizon</strong>
+        <p>Luxury hotel inspired by modern design and warm hospitality.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul class="footer-list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#rooms">Rooms</a></li>
+          <li><a href="#facilities">Facilities</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#privacy">Privacy Policy</a></li>
+          <li><a href="#terms">Terms & Conditions</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <p><i class="fa-solid fa-phone"></i> +60 3-1234 5678</p>
+        <p><i class="fa-solid fa-envelope"></i> <a href="mailto:info@carathorizonhotel.com">info@carathorizonhotel.com</a></p>
+        <p><i class="fa-solid fa-location-dot"></i> Kuala Lumpur, Malaysia</p>
+      </div>
+      <div class="footer-social">
+        <h4>Follow</h4>
+        <div class="social-links footer-social-links">
+          <a href="https://www.facebook.com/CaratHorizonHotel" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com/CaratHorizonHotel" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Carat Horizon Hotel. All Rights Reserved.</p>
+      <p>Designed by Carat Horizon Team.</p>
+    </div>
+    <div id="privacy" class="sr-only" aria-hidden="true"></div>
+    <div id="terms" class="sr-only" aria-hidden="true"></div>
+    <div id="faq" class="sr-only" aria-hidden="true"></div>
+  </footer>
+  <div class="gallery-lightbox" aria-hidden="true" hidden>
+    <div class="lightbox-backdrop"></div>
+    <div class="lightbox-content fade-up delay-1">
+      <button type="button" class="lightbox-close" aria-label="Close image view">×</button>
+      <img class="lightbox-image" src="" alt="" />
+      <button type="button" class="lightbox-nav lightbox-prev" aria-label="Previous image">←</button>
+      <button type="button" class="lightbox-nav lightbox-next" aria-label="Next image">→</button>
+      <p class="lightbox-caption"></p>
+    </div>
+  </div>
+  <button class="scroll-top" aria-label="Scroll to top">↑</button>
+  <script>
+    var roomToggles = document.querySelectorAll('.room-details-toggle');
+    roomToggles.forEach(function(btn){
+      btn.addEventListener('click', function(e){
+        var card = e.target.closest('.card-content');
+        if(!card) return;
+        var details = card.querySelector('.room-details');
+        var expanded = btn.getAttribute('aria-expanded') === 'true';
+        if(details){
+          if(expanded){
+            details.hidden = true;
+            btn.setAttribute('aria-expanded','false');
+            btn.textContent = 'View Details';
+          } else {
+            details.hidden = false;
+            btn.setAttribute('aria-expanded','true');
+            btn.textContent = 'Hide Details';
+          }
+        }
+      });
+    });
+
+    var contactForm = document.querySelector('.contact-form');
+    if(contactForm){
+      contactForm.addEventListener('submit', function(e){
+        e.preventDefault();
+        var name = document.getElementById('contact-name');
+        var email = document.getElementById('contact-email');
+        var phone = document.getElementById('contact-phone');
+        var message = document.getElementById('contact-message');
+        var success = contactForm.querySelector('.contact-success');
+        if(!name.value.trim() || !email.value.trim() || !phone.value.trim() || !message.value.trim()){
+          success.hidden = false;
+          success.textContent = 'Please complete all fields before sending.';
+          success.style.color = '#b94a45';
+          return;
+        }
+        success.hidden = true;
+        var submitBtn = contactForm.querySelector('button[type="submit"]');
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Sending...';
+        setTimeout(function(){
+          contactForm.reset();
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'Send Message';
+          success.hidden = false;
+          success.style.color = '';
+          success.textContent = 'Thank you! Your message has been sent successfully. We will respond within 24 hours.';
+        }, 900);
+      });
+    }
+
+    var heroTourBtn = document.querySelector('.hero-virtual-tour');
+    if(heroTourBtn){
+      heroTourBtn.addEventListener('click', function(e){
+        e.preventDefault();
+        var aboutSection = document.getElementById('about');
+        if(aboutSection){
+          aboutSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    }
+
+    var bookingForm = document.getElementById('booking-form');
+    if(bookingForm){
+      var bookingMessage = bookingForm.querySelector('.booking-message');
+      var checkinInput = document.getElementById('checkin');
+      var checkoutInput = document.getElementById('checkout');
+      var bookingSubmit = bookingForm.querySelector('button[type="submit"]');
+      var today = new Date();
+      today.setHours(0, 0, 0, 0);
+      var isoToday = today.toISOString().split('T')[0];
+      checkinInput.setAttribute('min', isoToday);
+
+      function getNextDay(dateString){
+        var date = new Date(dateString);
+        date.setDate(date.getDate() + 1);
+        return date.toISOString().split('T')[0];
+      }
+
+      function validateBookingDates(){
+        var checkinValue = checkinInput.value;
+        var checkoutValue = checkoutInput.value;
+        var valid = false;
+        if(checkinValue){
+          checkoutInput.setAttribute('min', getNextDay(checkinValue));
+        } else {
+          checkoutInput.setAttribute('min', isoToday);
+        }
+        if(checkinValue && checkoutValue){
+          var checkinDate = new Date(checkinValue);
+          var checkoutDate = new Date(checkoutValue);
+          if(checkoutDate > checkinDate){
+            bookingMessage.textContent = '';
+            bookingSubmit.disabled = false;
+            valid = true;
+          } else {
+            bookingMessage.textContent = 'Check-out date must be after the Check-in date.';
+            bookingMessage.style.color = '#b94a45';
+            bookingMessage.style.background = 'rgba(185, 74, 69, 0.12)';
+            bookingMessage.style.padding = '1rem';
+            bookingMessage.style.borderRadius = '18px';
+            bookingSubmit.disabled = true;
+          }
+        } else {
+          bookingSubmit.disabled = true;
+        }
+        return valid;
+      }
+
+      checkinInput.addEventListener('change', function(){
+        if(checkinInput.value){
+          checkoutInput.setAttribute('min', getNextDay(checkinInput.value));
+          if(!checkoutInput.value){
+            checkoutInput.value = getNextDay(checkinInput.value);
+          }
+        }
+        validateBookingDates();
+      });
+      checkoutInput.addEventListener('change', validateBookingDates);
+      validateBookingDates();
+
+      var adultsInput = document.getElementById('adults');
+      var childrenInput = document.getElementById('children');
+      var roomsInput = document.getElementById('booking-rooms');
+      var quantityControls = document.querySelectorAll('.quantity-control');
+
+      function refreshQuantityControl(control){
+        var field = control.dataset.field;
+        var min = parseInt(control.dataset.min, 10);
+        var max = parseInt(control.dataset.max, 10);
+        var input = document.getElementById(field);
+        var valueElem = control.querySelector('.quantity-value');
+        var value = parseInt(input.value, 10);
+        if(isNaN(value)){
+          value = min;
+        }
+        value = Math.max(min, Math.min(max, value));
+        input.value = value;
+        valueElem.textContent = value;
+        control.querySelector('.quantity-decrease').disabled = value <= min;
+        control.querySelector('.quantity-increase').disabled = value >= max;
+      }
+
+      quantityControls.forEach(function(control){
+        refreshQuantityControl(control);
+        control.querySelector('.quantity-decrease').addEventListener('click', function(){
+          var input = document.getElementById(control.dataset.field);
+          var min = parseInt(control.dataset.min, 10);
+          var value = parseInt(input.value, 10) || min;
+          if(value > min){
+            input.value = value - 1;
+            refreshQuantityControl(control);
+          }
+        });
+        control.querySelector('.quantity-increase').addEventListener('click', function(){
+          var input = document.getElementById(control.dataset.field);
+          var max = parseInt(control.dataset.max, 10);
+          var value = parseInt(input.value, 10) || 0;
+          if(value < max){
+            input.value = value + 1;
+            refreshQuantityControl(control);
+          }
+        });
+      });
+
+      bookingForm.addEventListener('submit', function(e){
+        e.preventDefault();
+        if(!validateBookingDates()){
+          return;
+        }
+        bookingMessage.textContent = 'Great choice! Your search is underway for ' + adultsInput.value + ' adults, ' + childrenInput.value + ' children and ' + roomsInput.value + ' room' + (roomsInput.value !== '1' ? 's' : '') + '.';
+        bookingMessage.style.color = '#ffffff';
+        bookingMessage.style.background = 'rgba(181, 138, 69, 0.22)';
+        bookingMessage.style.padding = '1rem';
+        bookingMessage.style.borderRadius = '18px';
+      });
+    }
+
+    var newsletterForm = document.querySelector('.newsletter-form');
+    if(newsletterForm){
+      var newsletterSuccess = document.querySelector('.newsletter-success');
+      newsletterForm.addEventListener('submit', function(e){
+        e.preventDefault();
+        var email = document.getElementById('newsletter-email');
+        if(!email.value.trim()){
+          email.focus();
+          return;
+        }
+        var submitBtn = newsletterForm.querySelector('button[type="submit"]');
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Submitting...';
+        setTimeout(function(){
+          newsletterForm.reset();
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'Subscribe';
+          newsletterSuccess.hidden = false;
+          newsletterSuccess.textContent = 'Thank you for subscribing! You\'ll receive exclusive promotions and hotel updates soon.';
+        }, 700);
+      });
+    }
+
+    document.querySelectorAll('img').forEach(function(img){
+      if(!img.hasAttribute('loading')){
+        img.setAttribute('loading', 'lazy');
+      }
+    });
+
+    var galleryImages = Array.from(document.querySelectorAll('.gallery-card img'));
+    var lightbox = document.querySelector('.gallery-lightbox');
+    var lightboxImage = document.querySelector('.lightbox-image');
+    var lightboxCaption = document.querySelector('.lightbox-caption');
+    var lightboxClose = document.querySelector('.lightbox-close');
+    var lightboxPrev = document.querySelector('.lightbox-prev');
+    var lightboxNext = document.querySelector('.lightbox-next');
+    var currentGalleryIndex = 0;
+
+    function showLightbox(index){
+      var image = galleryImages[index];
+      if(!image) return;
+      currentGalleryIndex = index;
+      lightboxImage.src = image.src;
+      lightboxImage.alt = image.alt;
+      lightboxCaption.textContent = image.alt || 'Gallery preview';
+      lightbox.hidden = false;
+      lightbox.setAttribute('aria-hidden', 'false');
+      lightbox.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function hideLightbox(){
+      lightbox.hidden = true;
+      lightbox.setAttribute('aria-hidden', 'true');
+      lightbox.classList.remove('active');
+      document.body.style.overflow = '';
+    }
+
+    function showPrev(){
+      var nextIndex = (currentGalleryIndex - 1 + galleryImages.length) % galleryImages.length;
+      showLightbox(nextIndex);
+    }
+
+    function showNext(){
+      var nextIndex = (currentGalleryIndex + 1) % galleryImages.length;
+      showLightbox(nextIndex);
+    }
+
+    galleryImages.forEach(function(img, index){
+      img.addEventListener('click', function(){
+        showLightbox(index);
+      });
+    });
+
+    lightboxClose.addEventListener('click', hideLightbox);
+    lightboxPrev.addEventListener('click', function(e){
+      e.stopPropagation();
+      showPrev();
+    });
+    lightboxNext.addEventListener('click', function(e){
+      e.stopPropagation();
+      showNext();
+    });
+
+    lightbox.addEventListener('click', function(e){
+      if(e.target.classList.contains('gallery-lightbox') || e.target.classList.contains('lightbox-backdrop')){
+        hideLightbox();
+      }
+    });
+
+    document.addEventListener('keydown', function(e){
+      if(lightbox.hidden) return;
+      if(e.key === 'Escape'){
+        hideLightbox();
+      }
+      if(e.key === 'ArrowLeft'){
+        showPrev();
+      }
+      if(e.key === 'ArrowRight'){
+        showNext();
+      }
+    });
+
+    var scrollBtn = document.querySelector('.scroll-top');
+    window.addEventListener('scroll', function(){
+      if(window.scrollY > document.querySelector('.hero').offsetHeight){
+        scrollBtn.classList.add('show');
+      } else {
+        scrollBtn.classList.remove('show');
+      }
+    });
+    scrollBtn.addEventListener('click', function(){
+      document.querySelector('.hero').scrollIntoView({ behavior: 'smooth' });
+    });
+
+    var sections = document.querySelectorAll('main section[id]');
+    function updateActiveLink(){
+      var fromTop = window.scrollY + 120;
+      sections.forEach(function(section){
+        var top = section.offsetTop;
+        var height = section.offsetHeight;
+        var id = section.getAttribute('id');
+        var link = document.querySelector('.main-nav a[href="#' + id + '"]');
+        if(!link) return;
+        if(fromTop >= top && fromTop < top + height){
+          link.classList.add('active');
+        } else {
+          link.classList.remove('active');
+        }
+      });
+    }
+    window.addEventListener('scroll', updateActiveLink);
+    window.addEventListener('load', updateActiveLink);
+  </script>
+</body>
+</html>
